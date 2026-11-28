@@ -1,0 +1,310 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #0b0d16;
+  color: #f5f5fa;
+}
+
+button, input {
+  font-family: inherit;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+  background: #0b0d16;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  padding: 30px 18px;
+  background: #11131f;
+  border-right: 1px solid #25283a;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: 800;
+  color: #a78bfa;
+  margin-bottom: 55px;
+  padding-left: 8px;
+}
+
+.menu-label {
+  color: #777b91;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin: 0 0 15px 12px;
+}
+
+.menu-item {
+  background: transparent;
+  color: #a6a8ba;
+  border: none;
+  text-align: left;
+  padding: 14px 13px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 7px;
+  transition: 0.2s;
+}
+
+.menu-item:hover {
+  background: #202238;
+  color: white;
+}
+
+.menu-item.active {
+  background: #292044;
+  color: #b69aff;
+  font-weight: 600;
+  border-left: 3px solid #9b72ff;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  padding: 16px 10px;
+  border-top: 1px solid #25283a;
+  color: #a5a6b5;
+  font-size: 12px;
+}
+
+.sidebar-bottom small {
+  display: block;
+  color: #777b91;
+  margin-top: 7px;
+}
+
+/* Main area */
+
+.main {
+  flex: 1;
+  padding: 35px 45px;
+  min-width: 0;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+  gap: 15px;
+}
+
+.topbar h1 {
+  font-size: 27px;
+  margin-bottom: 8px;
+}
+
+.topbar p {
+  color: #85899e;
+  font-size: 13px;
+}
+
+.wallet-btn {
+  background: linear-gradient(120deg, #8b5cf6, #6366f1);
+  color: white;
+  border: none;
+  padding: 13px 22px;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Welcome */
+
+.welcome {
+  padding: 35px;
+  border-radius: 15px;
+  background: linear-gradient(120deg, #29204c, #182444);
+  border: 1px solid #413365;
+  margin-bottom: 25px;
+}
+
+.welcome h2 {
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.welcome p {
+  color: #c2c1d5;
+  line-height: 1.7;
+  font-size: 14px;
+  max-width: 600px;
+}
+
+/* Statistics */
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.stat-card,
+.content-card {
+  background: #151827;
+  border: 1px solid #292d42;
+  border-radius: 13px;
+  padding: 25px;
+}
+
+.stat-card span {
+  color: #999caf;
+  font-size: 13px;
+}
+
+.stat-card h2 {
+  font-size: 26px;
+  margin-top: 17px;
+  color: #b69aff;
+}
+
+/* Content cards */
+
+.content-card {
+  margin-bottom: 22px;
+}
+
+.content-card h2 {
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.content-card p {
+  color: #9296aa;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+  flex-wrap: wrap;
+}
+
+.actions button,
+.primary-btn {
+  background: #865cf2;
+  color: white;
+  border: none;
+  padding: 13px 19px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.actions button:hover,
+.primary-btn:hover,
+.wallet-btn:hover {
+  opacity: 0.85;
+}
+
+.actions button:nth-child(2) {
+  background: #292d42;
+}
+
+.empty {
+  padding: 18px 0;
+}
+
+/* Forms */
+
+.form-card {
+  max-width: 650px;
+}
+
+.form-card label {
+  display: block;
+  margin: 22px 0 9px;
+  font-size: 13px;
+  color: #c3c5d4;
+}
+
+.form-card input {
+  width: 100%;
+  padding: 14px;
+  background: #0d1020;
+  border: 1px solid #34384e;
+  color: white;
+  border-radius: 8px;
+  outline: none;
+}
+
+.form-card input:focus {
+  border-color: #9875f7;
+}
+
+.primary-btn {
+  margin-top: 25px;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 800px) {
+  .sidebar {
+    width: 190px;
+    padding: 20px 12px;
+  }
+
+  .main {
+    padding: 25px 20px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .logo {
+    margin-bottom: 20px;
+  }
+
+  .menu-item {
+    display: inline-block;
+    margin: 3px;
+  }
+
+  .sidebar-bottom {
+    display: none;
+  }
+
+  .topbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .main {
+    padding: 22px 15px;
+  }
+
+  .welcome {
+    padding: 23px;
+  }
+}
